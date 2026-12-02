@@ -828,7 +828,7 @@ var ZOOM_FAR_PHONE = 1, ZOOM_FAR_DESK = 1;
 var PLATE_K = 1, BOOK_Z = 0, headerPx = 84;   
 var SUN = new THREE.Vector3(-7.5, 15, -6.5);
 async function buildScene() {
-  var names = await Promise.all([img('logo.png'), loadPic(MAG.photo), loadPic(RW + '01m-DSC05249-1200.webp')]);
+  var names = await Promise.all([img('logo.png'), loadPic(MAG.photo), loadPic('about/w/back-82-1200.webp')]);
   if (document.fonts && document.fonts.load) {
     var smp = RU ? 'Aa\u042f\u044f' : 'Aa';
     try { await Promise.all(['500 20px "Golos Text"', '600 20px "Golos Text"', '700 20px "Golos Text"', '400 20px Anton', '800 20px "Inter Tight"', '600 20px "Inter Tight"', '700 20px "Inter Tight"', 'italic 400 20px "Instrument Serif"', '400 20px "Archivo Black"', '400 20px "Alfa Slab One"', '700 20px Oswald', '400 20px "PT Serif"', 'italic 400 20px "PT Serif"'].map(function (f) { return document.fonts.load(f, smp); })); } catch (e) {}
